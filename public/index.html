@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All-in-One Image Tools - 100+ Free Image Processing Tools</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/enhancements.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fa-solid fa-swatchbook"></i>
+                    </div>
+                    <span class="logo-text">SumoTools<span class="pro">Pro</span></span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#tools" class="nav-link">Tools</a></li>
+                    <li><a href="#features" class="nav-link">Features</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                </ul>
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="title-line">Transform Your Images</span>
+                        <span class="title-line gradient-text">With 137+ AI-Powered Tools</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Professional image editing, resizing, compression, and conversion - with AI enhancements, bulk
+                        processing, and document tools. Free, fast, and secure.
+                    </p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary" onclick="scrollToTools()">
+                            <span>Explore Tools</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                        <button class="btn btn-secondary">
+                            <span>Upload Image</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="floating-card card-1">
+                        <div class="card-icon"><i class="fa-solid fa-crop-simple"></i></div>
+                        <div class="card-text">Resize</div>
+                    </div>
+                    <div class="floating-card card-2">
+                        <div class="card-icon"><i class="fa-solid fa-compress"></i></div>
+                        <div class="card-text">Compress</div>
+                    </div>
+                    <div class="floating-card card-3">
+                        <div class="card-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                        <div class="card-text">Crop</div>
+                    </div>
+                    <div class="floating-card card-4">
+                        <div class="card-icon"><i class="fa-solid fa-sliders"></i></div>
+                        <div class="card-text">Effects</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number" data-target="137">0</div>
+                    <div class="stat-label">Tools Available</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="1000000">0</div>
+                    <div class="stat-label">Images Processed</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="50000">0</div>
+                    <div class="stat-label">Happy Users</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="100">0</div>
+                    <div class="stat-label">% Free Forever</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools Section -->
+    <section class="tools-section" id="tools">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Browse Our Tools</h2>
+                <p class="section-subtitle">Choose from our comprehensive collection of image processing tools</p>
+            </div>
+
+            <!-- Search Bar -->
+            <div class="search-container">
+                <input type="text" id="toolSearch" class="search-input" placeholder="Search for a tool...">
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+            </div>
+
+            <!-- Category Tabs -->
+            <div class="category-tabs">
+                <button class="tab-btn active" data-category="all">All Tools</button>
+                <button class="tab-btn" data-category="popular"><i class="fa-solid fa-fire"></i> Popular</button>
+                <button class="tab-btn" data-category="ai"><i class="fa-solid fa-brain"></i> AI Tools</button>
+                <button class="tab-btn" data-category="bulk"><i class="fa-solid fa-layer-group"></i> Bulk</button>
+                <button class="tab-btn" data-category="editing"><i class="fa-solid fa-pen-to-square"></i>
+                    Editing</button>
+                <button class="tab-btn" data-category="effects"><i class="fa-solid fa-wand-magic-sparkles"></i>
+                    Effects</button>
+                <button class="tab-btn" data-category="resize"><i class="fa-solid fa-expand"></i> Resize</button>
+                <button class="tab-btn" data-category="compress"><i class="fa-solid fa-compress"></i> Compress</button>
+                <button class="tab-btn" data-category="convert"><i class="fa-solid fa-rotate"></i> Convert</button>
+                <button class="tab-btn" data-category="document"><i class="fa-solid fa-file-invoice"></i>
+                    Documents</button>
+                <button class="tab-btn" data-category="social"><i class="fa-solid fa-share-nodes"></i> Social</button>
+                <button class="tab-btn" data-category="seo"><i class="fa-solid fa-magnifying-glass-chart"></i>
+                    SEO</button>
+                <button class="tab-btn" data-category="security"><i class="fa-solid fa-shield-halved"></i>
+                    Security</button>
+                <button class="tab-btn" data-category="pdf"><i class="fa-solid fa-file-pdf"></i> PDF</button>
+            </div>
+
+            <!-- Tools Grid -->
+            <div class="tools-grid" id="toolsGrid"></div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section" id="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why Choose Us?</h2>
+                <p class="section-subtitle">Powerful features that make image processing effortless</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-bolt"></i></div>
+                    <h3 class="feature-title">Lightning Fast</h3>
+                    <p class="feature-desc">Process images instantly with our optimized algorithms</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3 class="feature-title">100% Secure</h3>
+                    <p class="feature-desc">Your images are processed locally and never stored</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-gem"></i></div>
+                    <h3 class="feature-title">Premium Quality</h3>
+                    <p class="feature-desc">Professional-grade results without quality loss</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                    <h3 class="feature-title">Easy to Use</h3>
+                    <p class="feature-desc">Intuitive interface designed for everyone</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+                    <h3 class="feature-title">All Devices</h3>
+                    <p class="feature-desc">Works perfectly on desktop, tablet, and mobile</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-gift"></i></div>
+                    <h3 class="feature-title">Completely Free</h3>
+                    <p class="feature-desc">All tools available at no cost, forever</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upload Modal -->
+    <div class="modal" id="uploadModal">
+        <div class="modal-overlay" onclick="closeModal()"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">×</button>
+            <div class="modal-header">
+                <h2 id="modalTitle">Upload Image</h2>
+            </div>
+            <div class="modal-body">
+                <div class="upload-zone" id="uploadZone">
+                    <input type="file" id="fileInput" accept="image/*" multiple hidden>
+                    <div class="upload-icon"><i class="fa-solid fa-cloud-arrow-up"></i></div>
+                    <h3>Drop your images here</h3>
+                    <p>or click to browse</p>
+                    <button class="btn btn-primary" onclick="document.getElementById('fileInput').click()">
+                        Choose Files
+                    </button>
+                </div>
+                <div class="tool-options" id="toolOptions"></div>
+                <div class="preview-section" id="previewSection" style="display:none;">
+                    <h3>Original Image</h3>
+                    <div id="imagePreview"></div>
+                </div>
+
+                <div class="result-section" id="resultSection"
+                    style="display:none; margin-top: 2rem; border-top: 1px solid var(--border); padding-top: 2rem;">
+                    <h3>Processed Result</h3>
+                    <div id="resultPreview" style="margin-top: 1rem;"></div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" onclick="closeModal()">Cancel</button>
+                <button class="btn btn-primary" id="processBtn" onclick="processImage()">Process Image</button>
+                <button class="btn btn-primary" id="downloadBtn" style="display: none; background: var(--success);"
+                    onclick="downloadResult()">
+                    <i class="fa-solid fa-download"></i> Download Result
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>ImageToolsPro</h4>
+                    <p>Professional image processing tools for everyone.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#tools">All Tools</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 SumoToolsPro. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/tools-data.js"></script>
+    <script src="/js/app.js"></script>
+</body>
+
+</html>
